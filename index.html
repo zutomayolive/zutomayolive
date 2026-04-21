@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ずっと真夜中でいいのに。라이브 캘린더</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <h1 class="site-title">ずっと真夜中でいいのに。</h1>
+        <p class="site-sub">라이브 캘린더</p>
+      </div>
+    </header>
+
+    <div class="view-toggle-bar">
+      <button class="view-btn active" id="viewMonthBtn">월별 캘린더</button>
+      <button class="view-btn" id="viewYearBtn">연간 일정</button>
+    </div>
+
+    <main class="main" id="mainCalendar">
+      <div class="calendar-wrapper">
+        <nav class="cal-nav">
+          <button
+            class="nav-btn nav-btn-year"
+            id="prevYearBtn"
+            aria-label="이전 연도"
+          >
+            &#8249;&#8249;
+          </button>
+          <button class="nav-btn" id="prevBtn" aria-label="이전 달">
+            &#8249;
+          </button>
+          <span class="cal-label" id="calLabel"></span>
+          <button class="nav-btn" id="nextBtn" aria-label="다음 달">
+            &#8250;
+          </button>
+          <button
+            class="nav-btn nav-btn-year"
+            id="nextYearBtn"
+            aria-label="다음 연도"
+          >
+            &#8250;&#8250;
+          </button>
+        </nav>
+
+        <div class="cal-grid-header">
+          <span>일</span><span>월</span><span>화</span><span>수</span
+          ><span>목</span><span>금</span><span>토</span>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
+      </div>
+
+      <aside class="detail-panel" id="detailPanel">
+        <div class="detail-empty" id="detailEmpty">
+          <p>날짜를 클릭하면 공연 정보가 표시됩니다</p>
+        </div>
+        <div class="detail-content" id="detailContent" hidden></div>
+      </aside>
+    </main>
+
+    <main class="main year-main" id="mainYear" style="display: none">
+      <div class="year-view-wrapper">
+        <nav class="cal-nav">
+          <button
+            class="nav-btn nav-btn-year"
+            id="prevYearBtn2"
+            aria-label="이전 연도"
+          >
+            &#8249;&#8249;
+          </button>
+          <span class="cal-label" id="yearLabel"></span>
+          <button
+            class="nav-btn nav-btn-year"
+            id="nextYearBtn2"
+            aria-label="다음 연도"
+          >
+            &#8250;&#8250;
+          </button>
+        </nav>
+        <div class="year-grid" id="yearGrid"></div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="legend">
+        <span class="legend-item"><span class="dot dot-tour"></span>투어</span>
+        <span class="legend-item"
+          ><span class="dot dot-festival"></span>페스티벌</span
+        >
+        <span class="legend-item"
+          ><span class="dot dot-special"></span>특별공연</span
+        >
+        <span class="legend-item"
+          ><span class="dot dot-member-only"></span>회원한정</span
+        >
+        <span class="legend-item"
+          ><span class="dot dot-online"></span>온라인</span
+        >
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
